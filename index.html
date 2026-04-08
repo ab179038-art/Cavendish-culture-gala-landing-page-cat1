@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cavendish Cultural Gala 2026</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            padding: 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #ff6b6b, #4ecdc4);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-bottom: 10px;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        .event {
+            margin: 10px 0;
+            padding: 10px;
+            background: #f0f8ff;
+            border-radius: 6px;
+        }
+
+        form input, form button {
+            display: block;
+            width: 100%;
+            margin: 10px 0;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        form button {
+            background: #ff6b6b;
+            color: white;
+            border: none;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 0.9rem;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Cavendish Cultural Gala 2026</h1>
+        <p>Kampala Campus • Saturday, May 15th</p>
+    </header>
+
+    <div class="container">
+        <div class="event">
+            <h3>Dance & Music</h3>
+            <p>10:00 – 12:00</p>
+        </div>
+        <div class="event">
+            <h3>Food Festival</h3>
+            <p>12:30 – 2:30</p>
+        </div>
+        <div class="event">
+            <h3>Awards</h3>
+            <p>3:00 – 4:00</p>
+        </div>
+
+        <form>
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email" required>
+            <input type="text" placeholder="Your Culture" required>
+            <button type="submit">Register for Gala</button>
+        </form>
+    </div>
+
+    <footer>
+        © 2026 Cavendish University Uganda • Kampala Campus
+    </footer>
+</body>
+</html>
